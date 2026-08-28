@@ -3,8 +3,8 @@
 ![Cover](cover.png)
 
 A step-by-step guide to building a working SOC lab on a local Kali Linux VM
-using the Elastic Stack — Elasticsearch, Kibana, Fleet Server, and Elastic
-Agent — the same components used in real production SOC environments.
+using the Elastic Stack, Elasticsearch, Kibana, Fleet Server, and Elastic
+Agent, the same components used in real production SOC environments.
 
 > Originally published on Medium: [Building a Local SOC Lab From Scratch](https://medium.com/@7ussein.91/building-a-local-soc-lab-from-scratch-a-step-by-step-guide-using-elastic-stack-727deb125c68)
 > This repo has the runnable files (script + configs) referenced in that write-up.
