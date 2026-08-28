@@ -1,0 +1,8 @@
+# Caps Elasticsearch's JVM heap to 1GB.
+# Critical on VMs — without this, Elasticsearch is memory-aggressive
+# by default and will repeatedly crash on constrained systems.
+#
+# Install at: /etc/elasticsearch/jvm.options.d/heap.options
+
+-Xms1g
+-Xmx1g
